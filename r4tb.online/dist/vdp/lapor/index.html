@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lapor Kerentanan — R4TB CyberTeam</title><meta name="description" content="Formulir pelaporan kerentanan (VDP) R4TB CyberTeam."><link rel="canonical" href="https://r4tb.online/vdp/lapor/">
+<meta property="og:type" content="website"><meta property="og:title" content="Lapor Kerentanan — R4TB CyberTeam"><meta property="og:description" content="Formulir pelaporan kerentanan (VDP) R4TB CyberTeam."><meta property="og:url" content="https://r4tb.online/vdp/lapor/"><meta property="og:image" content="https://r4tb.online/img/logo.png">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="/img/logo.png"><link rel="stylesheet" href="/css/style.css"></head>
+<body>
+<header class="top"><div class="w nav"><a class="brandbox" href="/"><img src="/img/logo.png" alt="" width="42" height="42"><span class="bt"><span class="brand">R4TB CyberTeam</span><span class="tag">Running For The Best</span></span></a><a href="/">Beranda</a><a href="/berita/">Berita</a><a href="/events/">Events</a><a href="/ctf/">CTF</a><a href="/vdp/" class="on">Bug Bounty &amp; VDP</a><a href="/cfp/">Call for Paper</a><a href="/volunteer/">Volunteer</a><a href="/sponsor/">Sponsor</a><a href="/kontak/">Kontak</a></div></header>
+<main id="main">
+<section><div class="w"><nav class="crumb"><a href="/vdp/">← Kebijakan VDP</a></nav><h2>Lapor Kerentanan</h2>
+<p class="mut">Sebelum melapor, pastikan temuan Anda ada di scope (<code>r4tb.online</code>) dan diuji tanpa melanggar aturan di <a href="/vdp/">kebijakan VDP</a>. Laporan ini hanya dibaca tim keamanan R4TB.</p>
+<form class="letter" id="fvdp" data-form data-key="63715f32-7657-47a3-b827-3a6e09b62eb8" data-mail="admin@r4tb.online" data-subject="[R4TB VDP] [{tingkat}] {jenis} — {url}"><input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off"><label>Nama / handle<input name="name" required maxlength="120"></label><label>Email (untuk balasan)<input name="email" type="email" required maxlength="150"></label>
+<label>Jenis kerentanan<select name="jenis" ><option>XSS</option><option>Injeksi</option><option>CSRF</option><option>Autentikasi / otorisasi</option><option>Kebocoran data / kunci rahasia</option><option>Penyalahgunaan formulir</option><option>Konfigurasi keamanan</option><option>Lainnya</option></select></label>
+<label>Perkiraan tingkat keparahan<select name="tingkat" ><option>Rendah</option><option>Sedang</option><option>Tinggi</option><option>Kritis</option></select></label>
+<label>URL / endpoint terdampak<input name="url" required maxlength="300" placeholder="https://r4tb.online/..."></label>
+<label>Deskripsi kerentanan<textarea name="deskripsi" required maxlength="4000" ></textarea></label><label>Langkah reproduksi<textarea name="langkah" required maxlength="4000" ></textarea></label><label>Dampak yang mungkin terjadi<textarea name="dampak" required maxlength="2000" ></textarea></label><label>Saran perbaikan (opsional)<textarea name="saran"  maxlength="2000" ></textarea></label>
+<label>Link bukti (Drive, Gist, Imgur, dll.) — opsional<input name="link_bukti" type="url" maxlength="300" placeholder="https://..."></label>
+<label>Lampiran bukti (opsional, maks 5 MB: png, jpg, pdf, txt, zip)<input type="file" name="attachment" accept=".png,.jpg,.jpeg,.pdf,.txt,.zip"></label>
+<small class="mut">Jangan melampirkan data pribadi pihak lain. Bila lampiran gagal terkirim, gunakan kolom link bukti di atas.</small>
+<label class="chk"><input type="checkbox" name="hof"> Boleh mencantumkan nama/handle saya di Hall of Fame bila laporan valid.</label>
+<label class="chk"><input type="checkbox" name="setuju" required> Saya menguji sesuai aturan VDP dan tidak mengakses atau mengubah data pihak lain.</label><button class="btn">Kirim Laporan</button><div class="msg" role="status"></div></form></div></section>
+</main>
+<footer><div class="w">© 2026 R4TB CyberTeam · Banda Aceh, Indonesia ·
+<a href="mailto:admin@r4tb.online">admin@r4tb.online</a> ·
+<a href="https://www.youtube.com/@r4tb.cyberteam" rel="noopener">YouTube</a> · <a href="https://whatsapp.com/channel/0029VbDC0cw7j6g561oLMs0Q" rel="noopener">WhatsApp Channel</a> · <a href="https://www.instagram.com/r4tb.cyberteam" rel="noopener">Instagram</a> · <a href="https://www.linkedin.com/company/r4tb-cyberteam" rel="noopener">LinkedIn</a></div></footer>
+<script src="/js/main.js" defer></script>
+</body></html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://r4tb.online/sitemap.xml
