@@ -72,25 +72,6 @@ a.slide:hover img{filter:brightness(1.07)}
 .sosmed .btn{display:inline-flex;align-items:center;gap:6px}
 .verif [hidden]{display:none!important}
 
-/* 8. Menu hamburger (layar sempit) */
-.menu{display:contents}
-.navbtn{display:none;margin-left:auto;width:46px;height:46px;border:1px solid #389b4899;border-radius:12px;background:linear-gradient(135deg,#0f130f,#142014);cursor:pointer;padding:0;place-content:center;gap:5px;flex:none}
-.navbtn span{display:block;width:22px;height:2.5px;border-radius:2px;background:var(--l);transition:transform .25s,opacity .2s}
-.navbtn:hover,.navbtn:focus-visible{box-shadow:0 0 14px #8ce01d55;outline:none}
-.top.open .navbtn span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
-.top.open .navbtn span:nth-child(2){opacity:0}
-.top.open .navbtn span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
-@media(max-width:1100px){
-  .js .nav{overflow:visible}
-  .js .navbtn{display:grid}
-  .js .menu{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;padding:6px 20px 16px;background:#111;border-bottom:1px solid var(--bd);box-shadow:0 18px 30px #000a;max-height:calc(100vh - 80px);overflow-y:auto}
-  .js .top.open .menu{display:flex}
-  .js .menu a{padding:14px 8px;font-size:16px;border-bottom:1px solid #ffffff14}
-  .js .menu a:last-child{border-bottom:0}
-  .js .menu a.on{color:var(--l);font-weight:700}
-}
-@media(max-width:420px){.brandbox .tag{display:none}.brandbox{padding:7px 12px 7px 9px}}
-
 /* 9. Tombol dokumen di samping tombol kirim */
 .factions{align-items:center}.factions .btn{margin-top:16px}
 

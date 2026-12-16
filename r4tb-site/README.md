@@ -121,7 +121,7 @@ Alternatif Live Server: `npm run watch`, lalu klik kanan `dist/index.html` > Ope
 
 Yang ditambahkan:
 - **Sponsor**: animasi mengambang yang berhenti saat disentuh mouse (`public/css/revisi.css`).
-- **Event seminar**: jadwal/lokasi baru, slider poster + ajakan gabung grup WhatsApp, paket Gratis/Standar, alur tiket, tombol "Buka dokumen seminar". Semua diatur dari `content/events/build-an-ethical-hacker.md` (field `gambar`, `slide2`, `slide2link`, `dokumen`).
+- **Event seminar**: jadwal/lokasi baru, slider poster + ajakan gabung grup WhatsApp, paket Gratis (dibuka) dan Paket Standar (teks tanggal dari field `standar:`; kosongkan/hapus field itu untuk menyembunyikan kartunya), alur tiket, tombol "Buka dokumen seminar". Semua diatur dari `content/events/build-an-ethical-hacker.md` (field `gambar`, `slide2`, `slide2link`, `dokumen`).
 - **Tiket QR digital**: dibuat di browser setelah daftar (`public/js/qr.js`, `public/js/tiket.js`); kode ikut terkirim ke email panitia lewat Web3Forms.
 - **Verifikasi panitia**: halaman `/verifikasi/` (tidak masuk sitemap, `noindex`). Tempel daftar kode peserta, scan QR, hasilnya TERDAFTAR / TIDAK TERDAFTAR / SUDAH CHECK-IN. Daftar peserta hanya disimpan di perangkat panitia (localStorage).
 - **Berita**: field baru `gambar:` (gambar sampul sendiri) dan `sosmed: ya` (tombol Instagram, YouTube, LinkedIn, WhatsApp Channel).
@@ -134,3 +134,6 @@ Yang ditambahkan:
 - **Form CFP**: tambahan nama instansi/sekolah/perusahaan, jabatan, status, domisili, dan persetujuan data.
 - **Menu hamburger** untuk layar sempit (di bawah 1100 px), logika di `public/js/tiket.js`, gaya di `public/css/revisi.css`.
 - **Panduan scan panitia**: di halaman `/verifikasi/` (langkah-langkah, tempat scan, arti warna hasil, QR untuk membuka halaman di HP lain) dan ringkasannya di bagian "Alur Tiket" halaman seminar.
+
+### Catatan teknis menu (16 Desember 2026)
+Gaya menu hamburger kini ditaruh langsung di `<head>` (`build/layout.mjs`, konstanta `NAV_CSS`) dan file CSS/JS diberi versi otomatis (`?v=...`). Jadi menu tetap rapi walau `revisi.css` atau JavaScript gagal dimuat, dan HP tidak memakai CSS lama dari cache setelah deploy ulang.

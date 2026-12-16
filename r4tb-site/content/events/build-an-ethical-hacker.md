@@ -5,6 +5,7 @@ lokasi: To Be Continued (Sekitar Banda Aceh)
 tanggal: 09:30 - 11:30, 20 Desember 2026
 status: Tiket gratis dibuka
 tiket: ya
+standar: Akan dibuka pada tanggal 17 Desember 2026
 gambar: /img/seminar-poster.jpg
 slide2: /img/grup-seminar.jpg
 slide2link: https://chat.whatsapp.com/FFw20aqVYtQ4W6i0fk6F6y
@@ -27,7 +28,7 @@ Siapa saja yang penasaran dengan cybersecurity. Tidak perlu bisa coding; semuany
 - Lokasi: To Be Continued (Sekitar Banda Aceh)
 - Jadwal: 09:30 - 11:30, 20 Desember 2026
 - Penyelenggara: R4TB CyberTeam
-- Tiket: Paket Gratis (tanpa makanan) sudah dibuka. Paket Standar: To Be Continued.
+- Tiket: Paket Gratis sudah dibuka. Paket Standar: Akan dibuka pada tanggal 17 Desember 2026.
 - Pendaftaran tiket lewat formulir di halaman ini; tiket digital berkode QR langsung kamu dapatkan.
 
 ## Ingin terlibat?

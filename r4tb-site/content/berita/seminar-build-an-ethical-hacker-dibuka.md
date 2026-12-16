@@ -7,7 +7,7 @@ gambar: /img/seminar-poster.jpg
 sosmed: ya
 ringkasan: Seminar Build An Ethical Hacker kini dibuka untuk publik di Banda Aceh. Tiket gratis sudah bisa didaftarkan, lengkap dengan tiket digital berkode QR.
 ---
-Kabar baik dari R4TB CyberTeam: seminar **Build An Ethical Hacker telah dibuka untuk publik!** Pendaftaran tiket gratis (tanpa makanan) sudah bisa dilakukan sekarang lewat [halaman acara](/events/build-an-ethical-hacker/).
+Kabar baik dari R4TB CyberTeam: seminar **Build An Ethical Hacker telah dibuka untuk publik!** Pendaftaran tiket gratis sudah bisa dilakukan sekarang lewat [halaman acara](/events/build-an-ethical-hacker/).
 
 Seminar ini jangkauannya masih di Banda Aceh dan dibuat khusus untuk memperkenalkan cybersecurity kepada masyarakat, guna meningkatkan kewaspadaan dan pengetahuan keamanan digital. Tidak perlu bisa coding; semuanya dimulai dari dasar.
 
@@ -16,8 +16,8 @@ Narasumber seminar datang dari R4TB CyberTeam dan AnonCyberTeam, dengan prestasi
 ## Informasi acara
 - Waktu: 09:30 - 11:30, 20 Desember 2026
 - Lokasi: To Be Continued (Sekitar Banda Aceh)
-- Paket Gratis (tanpa makanan): sudah dibuka
-- Paket Standar: To Be Continued
+- Paket Gratis: sudah dibuka
+- Paket Standar: Akan dibuka pada tanggal 17 Desember 2026
 
 ## Cara mendaftar
 1. Buka [halaman acara seminar](/events/build-an-ethical-hacker/) dan pilih Paket Gratis.
