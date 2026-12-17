@@ -1,0 +1,71 @@
+/* ===== R4TB CyberTeam — revisi.css (dimuat setelah style.css) =====
+   Isi: 1 Sponsor mengambang · 2 Slider poster · 3 Paket tiket · 7 Sosmed berita · 9 Tombol dokumen · 11 Peringatan kuota
+
+/* 1. Sponsor: berjalan mulus, tiap logo mengambang, berhenti saat disentuh mouse, lanjut saat dilepas */
+.spons{max-width:980px}
+.spons.is-carousel .sponsor-viewport{padding:30px 0 40px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.spons.is-carousel .sponsor-track{animation:sponsor-scroll 38s linear infinite;will-change:transform}
+.spons.is-carousel .sponsor-slide{position:relative;flex:0 0 min(calc(50vw - 20px),310px);min-height:230px}
+.spons.is-carousel .sponsor-slide::after{content:"";position:absolute;left:50%;bottom:10px;width:58%;height:16px;margin-left:-29%;border-radius:50%;background:radial-gradient(closest-side,#8ce01d66,transparent);animation:sponsor-shadow 5.6s ease-in-out infinite;pointer-events:none}
+.spons.is-carousel .sbig{animation:sponsor-float 5.6s ease-in-out infinite;will-change:transform}
+.spons.is-carousel .sbig img{filter:drop-shadow(0 10px 18px #00000066) drop-shadow(0 0 16px #8ce01d26);transition:transform .35s cubic-bezier(.2,.8,.2,1),filter .35s}
+.spons.is-carousel .sbig:hover img,.spons.is-carousel .sbig:focus-visible img{transform:scale(1.09);filter:drop-shadow(0 14px 24px #00000080) drop-shadow(0 0 28px #8ce01d88)}
+.spons.is-carousel .sbig:focus-visible{outline:2px solid var(--l);outline-offset:8px;border-radius:14px}
+/* jeda tiap logo agar tidak bergerak serempak */
+.spons.is-carousel .sponsor-slide:nth-child(2n) .sbig,.spons.is-carousel .sponsor-slide:nth-child(2n)::after{animation-delay:-1.9s}
+.spons.is-carousel .sponsor-slide:nth-child(3n) .sbig,.spons.is-carousel .sponsor-slide:nth-child(3n)::after{animation-delay:-3.6s}
+.spons.is-carousel .sponsor-slide:nth-child(4n) .sbig,.spons.is-carousel .sponsor-slide:nth-child(4n)::after{animation-delay:-.9s}
+/* disentuh mouse atau difokus keyboard: semuanya berhenti; dilepas: lanjut dari posisi yang sama */
+.spons.is-carousel .sponsor-viewport:hover .sponsor-track,.spons.is-carousel .sponsor-viewport:hover .sbig,.spons.is-carousel .sponsor-viewport:hover .sponsor-slide::after,
+.spons.is-carousel .sponsor-viewport:focus-within .sponsor-track,.spons.is-carousel .sponsor-viewport:focus-within .sbig,.spons.is-carousel .sponsor-viewport:focus-within .sponsor-slide::after{animation-play-state:paused}
+@keyframes sponsor-float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-16px) rotate(.6deg)}}
+@keyframes sponsor-shadow{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(.68);opacity:.4}}
+
+/* 2. Slider poster seminar */
+.slider{position:relative;overflow:hidden;border-radius:14px;border:1px solid var(--bd);background:#0c0e0c;touch-action:pan-y;user-select:none}
+.slides{display:flex;transition:transform .65s cubic-bezier(.22,.61,.36,1)}
+.slide{flex:0 0 100%;display:block;position:relative}
+.slide img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;-webkit-user-drag:none}
+a.slide:hover img{filter:brightness(1.07)}
+.sl-btn{position:absolute;top:calc(50% - 22px);transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:1px solid #389b4899;background:#0b0f0bcc;color:var(--l);font:700 26px/1 system-ui;cursor:pointer;display:grid;place-items:center;padding:0 0 3px;transition:background .2s,color .2s}
+.sl-btn:hover{background:var(--l);color:#111}.sl-prev{left:10px}.sl-next{right:10px}
+.sl-dots{display:flex;gap:8px;justify-content:center;padding:10px 0 12px;background:#0c0e0c}
+.sl-dots button{width:10px;height:10px;border-radius:50%;border:1px solid var(--l);background:#0b0f0bcc;padding:0;cursor:pointer;transition:width .25s,background .25s}
+.sl-dots button.on{background:var(--l);width:26px;border-radius:99px}
+@media(max-width:560px){.sl-btn{width:34px;height:34px;font-size:22px}}
+
+/* 3. Paket tiket */
+.paket{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.pk{display:flex;flex-direction:column;gap:2px}.pk .meta{margin-top:0}
+.pk-price{font-size:1.7rem;font-weight:800;color:var(--l);margin:.2em 0 .1em}
+.pk ul{flex:1;margin:6px 0 14px}.pk .btn{align-self:flex-start}
+.pk.off{border-style:dashed;opacity:.85}.pk.off .pk-price{font-size:1.25rem;color:var(--mut)}.pk.off .mut{flex:1;margin:6px 0 14px}
+.pk.off:hover{transform:none;box-shadow:none;border-color:var(--bd)}
+.btn:disabled{cursor:not-allowed}.btn:disabled:hover{background:var(--g);color:#fff;transform:none}
+
+
+
+
+/* 7. Tombol media sosial di berita */
+.sosmed{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.sosmed .btn{display:inline-flex;align-items:center;gap:6px}
+
+/* 9. Tombol dokumen di samping tombol kirim */
+.factions{align-items:center}.factions .btn{margin-top:16px}
+
+.paket .pk{max-width:460px}
+
+/* 11. Peringatan kuota */
+.alert{margin:14px 0;padding:14px 18px;border:1px solid #f5c542;border-left:5px solid #f5c542;border-radius:12px;background:#f5c54214;color:#ffe9a8}
+.alert b{color:#ffd35c}
+.quota{color:#ffd35c;font-weight:700;margin:6px 0}
+
+/* 12. Jarak antar kartu sponsor */
+.spons.is-carousel .sponsor-slide{box-sizing:border-box;padding:0 10px}
+
+/* 13. Pengumuman resmi */
+.notice{margin:18px 0;padding:20px 22px;border:1px solid #f5c542aa;border-left:6px solid #f5c542;border-radius:14px;background:linear-gradient(135deg,#f5c54218,#f5c54208);box-shadow:0 0 26px #f5c54214}
+.notice h2{margin:0 0 .6em;font-size:1.25rem;letter-spacing:.04em;color:#ffd35c}
+.notice p{margin:.55em 0}.notice .sign{margin-top:1.1em;color:#cfd8cf}.notice b{color:#ffe08a}
+.notice.small{margin:0;padding:12px 16px;border-radius:12px}.notice.small a{white-space:nowrap}
+.strip{padding:16px 0 0}
