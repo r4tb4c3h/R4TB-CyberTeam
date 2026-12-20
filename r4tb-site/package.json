@@ -1,0 +1,11 @@
+{
+  "name": "r4tb-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build/index.mjs",
+    "dev": "node build/dev.mjs",
+    "watch": "node build/dev.mjs --no-serve"
+  },
+  "engines": { "node": ">=18" }
+}
